@@ -1,6 +1,8 @@
 # Additional set of dependencies required in a local development env
 -c requirements.txt
-openapi-python-client
+# pinned: custom templates in osidb_bindings/templates_0.22.0 only work with this
+# exact version, bump only together with porting the templates
+openapi-python-client==0.22.0
 pip-tools
 pytest
 ruff
