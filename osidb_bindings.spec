@@ -7,7 +7,7 @@ Version:        %{version}
 Release:        %{release}
 Summary:        OSIDB Python Bindings
 
-URL:            https://github.com/RedHatProductSecurity/osdib-bindings
+URL:            https://github.com/RedHatProductSecurity/osidb-bindings
 Source0:        {{{ git_dir_pack }}}
 VCS:            {{{ git_dir_vcs }}}
 License: MIT
