@@ -21,7 +21,7 @@ setup(
         "Programming Language :: Python :: 3",
     ],
     packages=find_packages(),
-    python_requires=">=3.6",
+    python_requires=">=3.10",
     install_requires=[
         "aiohttp",
         "attrs",
